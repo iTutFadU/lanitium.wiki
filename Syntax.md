@@ -1,10 +1,14 @@
-# Syntax
+# General
 
-**Comments can now be multiline: `/* comment */`**
+Comments can now be multiline: `/* comment */`
 
 Numbers can now be written in binary, like `0b1101`. They can also now start with a `.` and contain underscores.
 
 For example: `.123`, `1_024`, and `0x_4__5_6_` are all valid. But `._5`, `0_b10`, and `_4.2` aren't.
+
+Indexing (element access) can now be performed using square brackets. Like `arr[1]`, `data['key']`, or `item[2]['components']` instead of `arr:1`, `data:'key'`, and `item:2:'components'` respectively.
+
+Functions can now be called directly with a map, like `to_nbt{'NoGravity' -> true}` and with a string, like `print 'Hello, World!'`.
 
 # Strings
 
@@ -19,7 +23,7 @@ From Scarpet:
 - `\t` -> Tab (`\x09`)
 - `\r` -> Carriage return (`\x0d`), previously unavailable in Scarpet
 
-Added in lanitium:
+Added in Lanitium:
 - `\f` -> Form feed (`\x0c`)
 - `\b` -> Backspace (`\x08`)
 - `\s` -> Space (`\x20`)
@@ -71,9 +75,3 @@ Raw strings are simple: they don't have escape characters.
 A raw string begins with any amount of `#` followed by a quote. It will only end after another quote immediately followed by the same amount of `#` as before the starting quote.
 
 Example: `##'raw #' stri\ng with \ and ''##` -> `raw #' stri\ng with \ and '`
-
-# Indexing and function calls
-
-Indexing (element access) can now be performed using square brackets, like `arr[1]`, `data['key']`, or `item[2]['components']` instead of `arr:1`, `data:'key'`, and `item:2:'components'` respectively.
-
-Functions can now be called directly with a map, like `to_nbt{'NoGravity' -> true}` and with a string, like `print 'Hello, World!'`.
